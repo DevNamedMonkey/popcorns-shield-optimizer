@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "popcorn_shield_optimizer",
+  "version": "${version}",
+  "name": "Popcorn's Shield Optimizer",
+  "description": "Makes shield blocking feel faster, smoother, and more responsive, even on high ping.",
+  "authors": ["MR_POPCORN_9234"],
+  "icon": "assets/popcorn_shield_optimizer/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["com.MR_POPCORN_9234.PopcornShieldOptimizer"] },
+  "mixins": ["popcorn-shield-optimizer.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": ">=1.21 <=1.21.11", "java": ">=21" }
+}
